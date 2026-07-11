@@ -77,19 +77,67 @@ const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
                           {project.description}
                         </p>
 
-                        {project.skills && project.skills.length > 0 && (
-                          <div class="flex flex-wrap gap-1.5 sm:gap-2 pt-2">
-                            {project.skills.map((skill) => (
-                              <span
-                                class={`px-2.5 sm:px-3 py-1 sm:py-1.5 bg-gray-900 text-white rounded-md sm:rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 ${
-                                  project.link ? "group-hover:bg-gray-800" : ""
-                                }`}
-                              >
-                                {skill}
-                              </span>
-                            ))}
-                          </div>
-                        )}
+                        {
+                          project.highlights && project.highlights.length > 0 && (
+                            <div class="space-y-2 pt-2">
+                              <h4 class="text-sm font-bold text-gray-800 tracking-wide">
+                                工夫点
+                              </h4>
+                              <ul class="list-disc list-inside space-y-1">
+                                {project.highlights.map((item) => (
+                                  <li class="text-sm text-gray-600 leading-relaxed">
+                                    {item}
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          )
+                        }
+
+                        {
+                          project.impact && (
+                            <div
+                              class="border-l-4 rounded-r-lg bg-gray-100 p-3 sm:p-4"
+                              style={{ borderColor: siteConfig.accentColor }}
+                            >
+                              <p class="text-sm font-semibold text-gray-800">
+                                導入効果
+                              </p>
+                              <p class="text-sm text-gray-600 mt-1">
+                                {project.impact}
+                              </p>
+                            </div>
+                          )
+                        }
+
+                        {
+                          (project.skills && project.skills.length > 0) && (
+                            <div class="flex flex-wrap gap-1.5 sm:gap-2 pt-2">
+                              {project.skills.map((skill) => (
+                                <span
+                                  class={`px-2.5 sm:px-3 py-1 sm:py-1.5 bg-gray-900 text-white rounded-md sm:rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 ${
+                                    project.link ? "group-hover:bg-gray-800" : ""
+                                  }`}
+                                >
+                                  {skill}
+                                </span>
+                              ))}
+                            </div>
+                          )
+                        }
+
+                        {
+                          (project.period || project.price) && (
+                            <div class="flex flex-wrap gap-3 pt-1 text-xs text-gray-500 font-mono">
+                              {project.period && (
+                                <span>開発期間: {project.period}</span>
+                              )}
+                              {project.price && (
+                                <span>参考価格: {project.price}</span>
+                              )}
+                            </div>
+                          )
+                        }
                       </div>
                     </Component>
                   </div>
