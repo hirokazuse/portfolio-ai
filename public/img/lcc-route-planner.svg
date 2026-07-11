@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#1e3a5f"/>
+  <text x="400" y="200" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="28" font-weight="bold">LCC Route Planner</text>
+  <text x="400" y="240" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="16">最安ルートシミュレーター</text>
+  <circle cx="200" cy="330" r="4" fill="#3b82f6"/><circle cx="320" cy="280" r="4" fill="#3b82f6"/><circle cx="450" cy="310" r="4" fill="#3b82f6"/><circle cx="560" cy="250" r="4" fill="#3b82f6"/>
+  <line x1="200" y1="330" x2="320" y2="280" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="320" y1="280" x2="450" y2="310" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="450" y1="310" x2="560" y2="250" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4,4"/>
+</svg>
