@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "芹田博和",
+  name: "Serita Hirokazu",
   title: "AIシステム開発 / データ自動化エンジニア",
   description: "芹田博和のポートフォリオサイト",
   accentColor: "#1d4ed8",
