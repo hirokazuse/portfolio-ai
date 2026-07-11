@@ -27,7 +27,7 @@ export const siteConfig = {
       name: "【最適化シミュレーター】LCC最安ルートプランナー & 運賃計算ツール",
       description:
         "複数の格安航空会社（LCC）の路線網、フライトスケジュール、および燃油サーチャージ等の変動コストを網羅的に解析し、目的地までの最安・最短ルートおよび総コストを即座に試算するシミュレーションシステム。",
-      image: "/img/lcc-route-planner.svg",
+      image: "/img/lcc-route-planner.png",
       highlights: [
         "大量のリクエストや複雑な乗り継ぎアルゴリズムの軽量化",
         "各航空会社の最新運賃データや手数料体系の正確なマッピング",
