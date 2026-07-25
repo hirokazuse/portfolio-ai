@@ -1,0 +1,16 @@
+{
+  "status": "active",
+  "progress": 80,
+  "progressNote": "profit-screenerプロジェクトをポートフォリオに追加（config.tsにプロジェクト情報を追記）",
+  "description": "Astro + Tailwind CSS製のポートフォリオテンプレート(DevPortfolio)",
+  "issues": {
+    "open": 0,
+    "closed": 0
+  },
+  "prs": {
+    "open": 0,
+    "merged": 0
+  },
+  "lastUpdated": "2026-07-26",
+  "notes": ""
+}

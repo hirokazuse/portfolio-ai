@@ -70,6 +70,19 @@ export const siteConfig = {
       link: "https://github.com/hirokazuse",
     },
     {
+      name: "【物販支援】Amazon×Shopee/eBay 無在庫転売 粗利一括判定・マーケットリサーチツール",
+      description:
+        "AmazonのCSVデータから仕入れ原価とShopee・eBay販売時の手数料を差し引き、粗利率30%以上の商品を一括判定するリサーチ支援ツール。外部ツールへのワンクリック連携で商品調査を効率化。",
+      highlights: [
+        "手数料・料率はUI上で編集可能にし、コード変更なしで市場ごとの料率変動に対応",
+        "ASINの正規表現抽出、Keepa・ERESA・オークファン等の外部リサーチツールへワンクリック連携",
+        "期待粗利/月・競合最安値との比較指標を追加し、商品の優先順位付けを支援",
+      ],
+      techStack: ["JavaScript", "Node.js", "Python", "Streamlit"],
+      skills: ["JavaScript", "Node.js", "Python"],
+      link: "https://github.com/hirokazuse/profit-screener",
+    },
+    {
       name: "AI Chat Hub Engine",
       description:
         "PlaywrightベースのマルチAI Connectorエンジン。ChatGPT/Claudeのブラウザ操作を一元管理し、REST APIで制御。ロックファイル競合対策やセッション管理を実装。",
