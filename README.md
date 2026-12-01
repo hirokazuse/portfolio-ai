@@ -1,187 +1,64 @@
-<img width="1943" height="1093" alt="image" src="https://github.com/user-attachments/assets/cc2ff955-17c2-48c7-81c8-479a0f061850" />
+<p align="center">
+  <img src="./public/jimuraku_icon.png" alt="じむらくラボ（H.S）" width="140" />
+</p>
 
-# DevPortfolio Template
+# じむらくラボ（H.S）のポートフォリオ
 
-A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to showcase their skills, experience, and projects in a clean, professional way.
+**業務システムエンジニア｜販売管理 × EC出品の自動化**
 
-This was completely rebuilt from the ground up from V1. This template was built to be entirely ready to go with a quick config edit (see below) but also provides the ability to easily extend in whatever way you want.
+EC出品の自動入力から小さく始めたい方へ。販売管理がわかるシステム屋です。
 
-This template also comes with `CLAUDE.md` and `.cursor/rules` files for easy integration with your existing AI workflows.
+🌐 サイト：https://hirokazuse.github.io/portfolio-ai/
 
-> **📬 Connect & Share!**  
-> For questions and updates, feel free to reach out on [**X (Twitter)**](https://x.com/rfitzio).  
-> If you've built and published your personal site with this template, I'd love to see it! Send me a DM 🚀
+## 自己紹介
 
-## Preview
+業務システム開発（販売管理・生産管理）を約10年担当し、要件定義から設計・開発・運用まで経験しました。その後、個人事業で仕入れ・販売・EC出品に携わり、「使う側」の立場で業務を見てきました。
 
-To view a live preview of the site, [click here](https://ryanfitzgerald.github.io/devportfolio/).
+現在は Next.js・Supabase・Docker で業務システムを企画から本番運用まで一人で担当しています。「入力する人が楽になるか」を基準に、小さく作って一緒に育てる進め方を大切にしています。
 
-## Built With
+**使用技術：** C# / VB.NET / SQL Server / PostgreSQL / Supabase / Next.js / TypeScript / Python（FastAPI）/ Google Apps Script / Docker / Git
 
-- **[Astro](https://astro.build/)** - Static site generator for modern web apps
-- **[Tailwind CSS v4](https://tailwindcss.com/)** - Utility-first CSS framework
-- **[Tabler Icons](https://tabler.io/icons)** - Free and open source icons
-- **TypeScript** - For type-safe configuration
+## 制作物
 
-## Updating the Template
+※ リポジトリは非公開のため、説明のみ掲載しています。
 
-### Configuration
+### 1. eBay出品チェックツール listing-checker
 
-The template is designed to be easily customizable through the `src/config.ts` file. This single file controls:
+Gemini が出力した英文を Title・Description・Item Specifics に分け、ルール違反（cm/inch の不足、Brand 表記、MPN など）を赤で表示するツール。
 
-- **Personal Information**: Name, title, description
-- **Accent Color**: Primary color theme (changing this will change the accent color site wide)
-- **Social Links**: Email, LinkedIn, Twitter, GitHub (all optional)
-- **About Section**: Personal bio/description
-- **Skills**: List of technical skills
-- **Projects**: Project showcase with descriptions and links
-- **Experience**: Work history with bullet points
-- **Education**: Educational background and achievements
+- 技術：HTML / JavaScript
 
-If skills, projects, experience, or education are removed from the config, those sections will be hidden entirely.
+### 2. 就職支援サービスの求人検索・求職者管理Webシステム
 
-### Example structures
+求人検索と求職者管理を行う Web システム。要件定義から本番運用まで単独で担当。
 
-Here's what the config data structure looks like for each section:
+- 技術：Next.js / Supabase / Docker / Ubuntu Server
 
-#### Basic Information
-```typescript
-name: "Your Name",
-title: "Your Job Title",
-description: "Brief site description",
-accentColor: "#1d4ed8", // Hex color for theme
-```
+### 3. 予約・集計システム
 
-#### Social Links (all optional)
-```typescript
-social: {
-  email: "your-email@example.com",
-  linkedin: "https://linkedin.com/in/yourprofile",
-  twitter: "https://twitter.com/yourprofile", 
-  github: "https://github.com/yourusername",
-}
-```
+予約と集計を行うシステムのチーム開発。
 
-#### About Section
-```typescript
-aboutMe: "A paragraph describing yourself, your background, interests, and what you're passionate about. This appears in the About section of your portfolio."
-```
+- 技術：Python（FastAPI）/ MySQL / Docker Compose
 
-#### Skills
-```typescript
-skills: ["JavaScript", "React", "Node.js", "Python", "AWS", "Docker"]
-```
+## 職務経歴
 
-#### Projects
-```typescript
-projects: [
-  {
-    name: "Project Name",
-    description: "Brief description of what the project does and its impact",
-    link: "https://github.com/yourusername/project",
-    skills: ["React", "Node.js", "AWS"], // Technologies used
-  }
-]
-```
+| 期間 | 内容 | 役割 |
+|---|---|---|
+| 2009〜2011 | 小売業向け販売管理システムのアドオン開発 | サブリーダー |
+| 2008 | 銀行・公共サービス関連のアドオン開発 | |
+| 2004〜2008 | 小売業 社内情報システム部（販売管理システムのリプレースと運用） | サブリーダー |
+| 2003〜2004 | 食品業界向け生産管理システムの開発 | |
 
-#### Experience
-```typescript
-experience: [
-  {
-    company: "Company Name",
-    title: "Your Job Title",
-    dateRange: "Jan 2022 - Present",
-    bullets: [
-      "Led development of microservices architecture serving 1M+ users",
-      "Reduced API response times by 40% through optimization",
-      "Mentored team of 5 junior developers",
-    ],
-  }
-]
-```
+## 資格
 
-#### Education
-```typescript
-education: [
-  {
-    school: "University Name",
-    degree: "Bachelor of Science in Computer Science",
-    dateRange: "2014 - 2018",
-    achievements: [
-      "Graduated Magna Cum Laude with 3.8 GPA",
-      "Dean's List all semesters",
-      "President of Computer Science Club"
-    ]
-  }
-]
-```
+- 基本情報技術者
+- 初級システムアドミニストレータ
+- オラクルマスターシルバー
 
-### Icons
+## お仕事の相談
 
-The template uses [Tabler Icons](https://tabler.io/icons) for all icons. If you wish to add more icons and have it look consistent with what's already there, you can browse through their extensive icon library.
+💬 [ココナラのプロフィール](https://coconala.com/users/4318552) からお気軽にご相談ください。
 
-## Project Structure
+---
 
-```
-devportfolio/
-├── public/
-│   └── favicon.svg          # Site favicon
-├── src/
-│   ├── components/          # Astro components
-│   │   ├── About.astro      # About section
-│   │   ├── Education.astro  # Education section
-│   │   ├── Experience.astro # Work experience section
-│   │   ├── Footer.astro     # Site footer
-│   │   ├── Header.astro     # Navigation header
-│   │   ├── Hero.astro       # Hero/intro section
-│   │   └── Projects.astro   # Projects showcase
-│   ├── pages/
-│   │   └── index.astro      # Main page layout
-│   ├── styles/
-│   │   └── global.css       # Global styles
-│   └── config.ts            # Site configuration
-├── astro.config.mjs         # Astro configuration
-├── package.json             # Project dependencies
-├── tailwind.config.js       # Tailwind configuration
-└── tsconfig.json            # TypeScript configuration
-```
-
-## Local Development
-
-If you'd like to run it locally:
-
-```
-git clone https://github.com/RyanFitzgerald/devportfolio.git
-cd devportfolio
-npm install
-```
-
-After that, start up the Astro dev server with:
-
-```
-npm run dev
-```
-
-## Deployment
-
-The template can be deployed to any static hosting service easily (and in most cases, completely free). Here are some options:
-
-- To deploy with Netlify, [click here](https://docs.astro.build/en/guides/deploy/netlify/).
-- To deploy with Vercel, [click here](https://docs.astro.build/en/guides/deploy/vercel/).
-- To deploy with GitHub Pages, [click here](https://docs.astro.build/en/guides/deploy/github/).
-- To deploy with Cloudflare Pages, [click here](https://docs.astro.build/en/guides/deploy/cloudflare/).
-- To deploy with Render, [click here](https://docs.astro.build/en/guides/deploy/render/).
-
-Want to deploy somewhere else? Find more guides [here](https://docs.astro.build/en/guides/deploy/).
-
-## Changelog
-
-To view the changelog, see CHANGELOG.md.
-
-## License
-
-This project is fully and completely MIT. See LICENSE.md.
-
-## Questions?
-
-Feel free to reach out on [X (Twitter)](https://x.com/rfitzio) if you have any questions or need help.
+このサイトは [DevPortfolio](https://github.com/RyanFitzgerald/devportfolio)（Ryan Fitzgerald、MIT License）をもとにしています。ライセンス全文は [LICENSE.md](./LICENSE.md) をご覧ください。

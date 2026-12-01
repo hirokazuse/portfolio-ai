@@ -1,7 +1,7 @@
 {
   "status": "active",
-  "progress": 80,
-  "progressNote": "hirokazuseアカウントのpublicリポジトリ7件（ai-secretary, ai-link-hub, clipboard-relay, ai-chat-hub, relay, lcc-route-planner, loopai）をprivateに切替。portfolio-aiはGitHub Pages利用のためpublic維持。事前調査でPages利用/他リポジトリ参照/機密情報漏洩の3点を確認し漏洩なしを確認。切替後、Vercel連携のai-link-hub/lcc-route-plannerは再デプロイでビルド成功を確認、ai-project-dashboardはローカルdata/projects.jsonのみで独立動作することを確認",
+  "progress": 90,
+  "progressNote": "ポートフォリオを「じむらくラボ（H.S）」名義の内容に全面差し替え（業務システム×EC出品の自動化）。見出し・ナビ・READMEを日本語化、メール/LinkedIn/X削除、ココナラ相談ボタンとアイコン（ファビコン兼用）を追加、未使用画像を削除",
   "description": "Astro + Tailwind CSS製のポートフォリオテンプレート(DevPortfolio)",
   "issues": {
     "open": 0,
@@ -11,6 +11,6 @@
     "open": 0,
     "merged": 0
   },
-  "lastUpdated": "2026-07-26",
+  "lastUpdated": "2026-12-01",
   "notes": ""
 }
