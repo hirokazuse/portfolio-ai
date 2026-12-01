@@ -1,7 +1,7 @@
 {
   "status": "active",
   "progress": 90,
-  "progressNote": "ポートフォリオを「じむらくラボ（H.S）」名義の内容に全面差し替え（業務システム×EC出品の自動化）。見出し・ナビ・READMEを日本語化、メール/LinkedIn/X削除、ココナラ相談ボタンとアイコン（ファビコン兼用）を追加、未使用画像を削除",
+  "progressNote": "制作物に「LCC Route Planner」（公開サイト lcc-route-planner.vercel.app、画像は既存SVG）を追加し、config.ts と README に反映",
   "description": "Astro + Tailwind CSS製のポートフォリオテンプレート(DevPortfolio)",
   "issues": {
     "open": 0,

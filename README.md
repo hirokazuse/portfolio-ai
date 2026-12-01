@@ -20,7 +20,7 @@ EC出品の自動入力から小さく始めたい方へ。販売管理がわか
 
 ## 制作物
 
-※ リポジトリは非公開のため、説明のみ掲載しています。
+※ リポジトリは非公開のため、GitHub へのリンクは載せていません。
 
 ### 1. eBay出品チェックツール listing-checker
 
@@ -39,6 +39,13 @@ Gemini が出力した英文を Title・Description・Item Specifics に分け�
 予約と集計を行うシステムのチーム開発。
 
 - 技術：Python（FastAPI）/ MySQL / Docker Compose
+
+### 4. LCC Route Planner
+
+LCC（格安航空会社）を組み合わせた周遊ルートを AI で検索し、旅程の編集や入力内容の保存ができる Web アプリ。カードの海外手数料と為替レートを含めた国別サイトの運賃比較や、予約サイト（Skyscanner・Kiwi.com）へのリンクにも対応。
+
+- 公開サイト：https://lcc-route-planner.vercel.app
+- 技術：HTML / JavaScript / MapLibre GL JS / Vercel Functions / Groq API / ExchangeRate-API
 
 ## 職務経歴
 

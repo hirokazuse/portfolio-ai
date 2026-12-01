@@ -50,6 +50,14 @@ export const siteConfig = {
       description: "予約と集計を行うシステムのチーム開発。",
       skills: ["Python", "FastAPI", "MySQL", "Docker Compose"],
     },
+    {
+      name: "LCC Route Planner",
+      description:
+        "LCC（格安航空会社）を組み合わせた周遊ルートをAIで検索し、旅程の編集や入力内容の保存ができるWebアプリ。カードの海外手数料と為替レートを含めた国別サイトの運賃比較や、予約サイト（Skyscanner・Kiwi.com）へのリンクにも対応。",
+      image: "/img/lcc-route-planner.svg",
+      link: "https://lcc-route-planner.vercel.app",
+      skills: ["HTML", "JavaScript", "MapLibre GL JS", "Vercel Functions", "Groq API", "ExchangeRate-API"],
+    },
   ] as {
     name: string;
     description: string;
